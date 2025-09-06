@@ -1,0 +1,25 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Django media and static files (optional if you store locally)
+media/
+staticfiles/
+
+# Environment variables
+.env
+
+# IDE/editor settings
+.vscode/
+.idea/
+.DS_Store
+
+# Backup / temp files
+*.bak
+*.swp
+*.tmp
